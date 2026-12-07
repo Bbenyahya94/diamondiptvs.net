@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://diamondiptvs.net/sitemap.xml
+
